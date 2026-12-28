@@ -20,29 +20,19 @@
 </br>
 </br>
 
-<div align="left">
+<div align="center">
 <p align="left">
 <details>
-<summary>ponytown information</summary>
+<summary>ponytown information.</summary>
 </br>
-- my whispers are disabled to friends only. if you want to interact with me, sign my ata.</br>
-- i mainly sit around the jjba area or the docks.. other times i sit with friends.</br>
-- c+h is welcome unless my name says otherwise.</br>
-
+[1]ㅤc+h is always welcome unless my name says otherwise.ㅤㅤ[2]ㅤi sit anywhere on the map. my main spots are the docks and jjba area as my gyro pony.ㅤㅤ[3]ㅤwhispers are disabled for everyone except friends always.
 </details>
 </p>
 </div>
-ㅤ
-<div align="right">
-<p align="right">
-<details>
-<summary>nominations</summary>
 
-<img width="539" height="27" alt="Screenshot 2026-12-15 1 14 14 AM" src="https://github.com/user-attachments/assets/5aab8762-05d3-4d0b-a695-1336fb75de2c" />
-<img width="1247" height="314" alt="image" src="https://github.com/user-attachments/assets/1ce1eb42-aafc-47d2-8827-1016fb19aeba" />
+</br>
+</br>
 
 
+<img width="736" height="552" alt="2e8f04c96e45e1cca274f683b839695d" src="https://github.com/user-attachments/assets/8b701355-686d-41c6-9f58-361a910248c8" />
 
-</details>
-</p>
-</div>
